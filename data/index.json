@@ -1,5 +1,76 @@
 [
  {
+  "id": "20261210T125516Z-82858c3-48550243491",
+  "runId": "48550243491",
+  "runNumber": 215,
+  "runUrl": "https://github.com/prakashbsamanta/tuples/actions/runs/48550243491",
+  "context": "pr",
+  "pr": {
+   "number": 132,
+   "title": "build(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2",
+   "url": "https://github.com/prakashbsamanta/tuples/pull/132"
+  },
+  "branch": "dependabot/npm_and_yarn/cross-spawn-7.1.2",
+  "sha": "82858c39bc69ba6263f04d63b44c92aaecd53511",
+  "shortSha": "82858c3",
+  "commitUrl": "https://github.com/prakashbsamanta/tuples/commit/82858c39bc69ba6263f04d63b44c92aaecd53511",
+  "timestamp": "2026-12-10T12:55:16.887Z",
+  "status": "passed",
+  "suites": {
+   "unit": {
+    "total": 67,
+    "passed": 67,
+    "failed": 0,
+    "skipped": 0,
+    "durationMs": 71.6943359375,
+    "files": 10
+   },
+   "integration": {
+    "total": 22,
+    "passed": 22,
+    "failed": 0,
+    "skipped": 0,
+    "durationMs": 8795.746826171875,
+    "files": 2
+   },
+   "e2e": {
+    "total": 5,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "flaky": 0,
+    "durationMs": 14733
+   }
+  },
+  "coverage": {
+   "lines": 41.41,
+   "statements": 39.79,
+   "functions": 30.27,
+   "branches": 31.85
+  },
+  "bundle": {
+   "criticalKb": 413.3,
+   "budgetKb": 420
+  },
+  "lighthouse": {
+   "performance": 66,
+   "accessibility": 98,
+   "bestPractices": 100,
+   "fcpMs": 3914,
+   "lcpMs": 7667,
+   "tbtMs": 56,
+   "cls": 0,
+   "speedIndexMs": 3914
+  },
+  "details": {
+   "vitest": "runs/20261210T125516Z-82858c3-48550243491/vitest.json",
+   "playwright": "runs/20261210T125516Z-82858c3-48550243491/playwright.json",
+   "lighthouse": "runs/20261210T125516Z-82858c3-48550243491/lighthouse.json",
+   "size": "runs/20261210T125516Z-82858c3-48550243491/size.json",
+   "coverage": "runs/20261210T125516Z-82858c3-48550243491/coverage.json"
+  }
+ },
+ {
   "id": "20261123T043454Z-1202150-45112473958",
   "runId": "45112473958",
   "runNumber": 214,
