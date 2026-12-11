@@ -1,0 +1,11 @@
+{
+  "fetchTime": "2026-12-11T13:22:15.924Z",
+  "performance": 66,
+  "accessibility": 98,
+  "bestPractices": 100,
+  "fcpMs": 3913,
+  "lcpMs": 7666,
+  "tbtMs": 45,
+  "cls": 0,
+  "speedIndexMs": 3913
+}
