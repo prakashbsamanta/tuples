@@ -1,0 +1,52 @@
+{
+  "budgetKb": 420,
+  "criticalKb": 476,
+  "critical": [
+    {
+      "name": "index-CR4XFtxO.js",
+      "kb": 286.6
+    },
+    {
+      "name": "react-vendor-D7Ogf4oN.js",
+      "kb": 93
+    },
+    {
+      "name": "motion-CYjm0h-8.js",
+      "kb": 43.5
+    },
+    {
+      "name": "flow-CL4aiyKi.js",
+      "kb": 33.4
+    },
+    {
+      "name": "sqljs-CrhBJzjF.js",
+      "kb": 19.5
+    }
+  ],
+  "lazy": [
+    {
+      "name": "editor-BDsY2Jd9.js",
+      "kb": 139.6
+    },
+    {
+      "name": "ResultChart-BVdQWHLv.js",
+      "kb": 127.2
+    },
+    {
+      "name": "Home-DsftvIMe.js",
+      "kb": 48
+    },
+    {
+      "name": "ProofTerminal-DkpGi6pr.js",
+      "kb": 2.1
+    },
+    {
+      "name": "juice-D3D7DpM5.js",
+      "kb": 0.7
+    },
+    {
+      "name": "SqlEditor-QmD1M2bB.js",
+      "kb": 0.4
+    }
+  ]
+}

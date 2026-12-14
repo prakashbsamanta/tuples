@@ -1,5 +1,76 @@
 [
  {
+  "id": "20261214T043442Z-bfc21ce-49213081335",
+  "runId": "49213081335",
+  "runNumber": 217,
+  "runUrl": "https://github.com/prakashbsamanta/tuples/actions/runs/49213081335",
+  "context": "pr",
+  "pr": {
+   "number": 134,
+   "title": "build(deps): bump the dev-minor-patch group across 1 directory with 22 updates",
+   "url": "https://github.com/prakashbsamanta/tuples/pull/134"
+  },
+  "branch": "dependabot/npm_and_yarn/dev-minor-patch-e6558c1a09",
+  "sha": "bfc21ce7279298fdda7dc87b1b583650d4a59a62",
+  "shortSha": "bfc21ce",
+  "commitUrl": "https://github.com/prakashbsamanta/tuples/commit/bfc21ce7279298fdda7dc87b1b583650d4a59a62",
+  "timestamp": "2026-12-14T04:34:42.622Z",
+  "status": "passed",
+  "suites": {
+   "unit": {
+    "total": 67,
+    "passed": 67,
+    "failed": 0,
+    "skipped": 0,
+    "durationMs": 58.427490234375,
+    "files": 10
+   },
+   "integration": {
+    "total": 22,
+    "passed": 22,
+    "failed": 0,
+    "skipped": 0,
+    "durationMs": 5941.783447265625,
+    "files": 2
+   },
+   "e2e": {
+    "total": 5,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "flaky": 0,
+    "durationMs": 8954
+   }
+  },
+  "coverage": {
+   "lines": 41.41,
+   "statements": 39.79,
+   "functions": 30.27,
+   "branches": 31.85
+  },
+  "bundle": {
+   "criticalKb": 476,
+   "budgetKb": 420
+  },
+  "lighthouse": {
+   "performance": 75,
+   "accessibility": 98,
+   "bestPractices": 100,
+   "fcpMs": 909,
+   "lcpMs": 8113,
+   "tbtMs": 39,
+   "cls": 0,
+   "speedIndexMs": 2350
+  },
+  "details": {
+   "vitest": "runs/20261214T043442Z-bfc21ce-49213081335/vitest.json",
+   "playwright": "runs/20261214T043442Z-bfc21ce-49213081335/playwright.json",
+   "lighthouse": "runs/20261214T043442Z-bfc21ce-49213081335/lighthouse.json",
+   "size": "runs/20261214T043442Z-bfc21ce-49213081335/size.json",
+   "coverage": "runs/20261214T043442Z-bfc21ce-49213081335/coverage.json"
+  }
+ },
+ {
   "id": "20261211T132230Z-c959785-48791102431",
   "runId": "48791102431",
   "runNumber": 216,
@@ -10571,495 +10642,6 @@
    "lighthouse": "runs/20260615T043500Z-f20845d-27524206581/lighthouse.json",
    "size": "runs/20260615T043500Z-f20845d-27524206581/size.json",
    "coverage": "runs/20260615T043500Z-f20845d-27524206581/coverage.json"
-  }
- },
- {
-  "id": "20260613T005401Z-fb9a35e-27451542932",
-  "runId": "27451542932",
-  "runNumber": 58,
-  "runUrl": "https://github.com/prakashbsamanta/tuples/actions/runs/27451542932",
-  "context": "pr",
-  "pr": {
-   "number": 36,
-   "title": "build(deps): bump esbuild and vite",
-   "url": "https://github.com/prakashbsamanta/tuples/pull/36"
-  },
-  "branch": "dependabot/npm_and_yarn/multi-f57e1e291f",
-  "sha": "fb9a35eaafc0b30e982ba4d57cdf266627933f4f",
-  "shortSha": "fb9a35e",
-  "commitUrl": "https://github.com/prakashbsamanta/tuples/commit/fb9a35eaafc0b30e982ba4d57cdf266627933f4f",
-  "timestamp": "2026-06-13T00:54:01.314Z",
-  "status": "passed",
-  "suites": {
-   "unit": {
-    "total": 67,
-    "passed": 67,
-    "failed": 0,
-    "skipped": 0,
-    "durationMs": 91.267578125,
-    "files": 10
-   },
-   "integration": {
-    "total": 22,
-    "passed": 22,
-    "failed": 0,
-    "skipped": 0,
-    "durationMs": 11218.674072265625,
-    "files": 2
-   },
-   "e2e": {
-    "total": 5,
-    "passed": 5,
-    "failed": 0,
-    "skipped": 0,
-    "flaky": 0,
-    "durationMs": 14796
-   }
-  },
-  "coverage": {
-   "lines": 41.41,
-   "statements": 39.79,
-   "functions": 30.27,
-   "branches": 31.85
-  },
-  "bundle": {
-   "criticalKb": 524,
-   "budgetKb": 420
-  },
-  "lighthouse": {
-   "performance": 63,
-   "accessibility": 98,
-   "bestPractices": 100,
-   "fcpMs": 4670,
-   "lcpMs": 8274,
-   "tbtMs": 83,
-   "cls": 0,
-   "speedIndexMs": 4670
-  },
-  "details": {
-   "vitest": "runs/20260613T005401Z-fb9a35e-27451542932/vitest.json",
-   "playwright": "runs/20260613T005401Z-fb9a35e-27451542932/playwright.json",
-   "lighthouse": "runs/20260613T005401Z-fb9a35e-27451542932/lighthouse.json",
-   "size": "runs/20260613T005401Z-fb9a35e-27451542932/size.json",
-   "coverage": "runs/20260613T005401Z-fb9a35e-27451542932/coverage.json"
-  }
- },
- {
-  "id": "20260611T133422Z-715848e-27350489727",
-  "runId": "27350489727",
-  "runNumber": 57,
-  "runUrl": "https://github.com/prakashbsamanta/tuples/actions/runs/27350489727",
-  "context": "production",
-  "pr": null,
-  "branch": "main",
-  "sha": "715848ed5e986e64b5d1f93e10853c71a3cc85cc",
-  "shortSha": "715848e",
-  "commitUrl": "https://github.com/prakashbsamanta/tuples/commit/715848ed5e986e64b5d1f93e10853c71a3cc85cc",
-  "timestamp": "2026-06-11T13:34:22.953Z",
-  "status": "passed",
-  "suites": {
-   "unit": {
-    "total": 67,
-    "passed": 67,
-    "failed": 0,
-    "skipped": 0,
-    "durationMs": 85.142333984375,
-    "files": 10
-   },
-   "integration": {
-    "total": 22,
-    "passed": 22,
-    "failed": 0,
-    "skipped": 0,
-    "durationMs": 10908.89453125,
-    "files": 2
-   },
-   "e2e": {
-    "total": 5,
-    "passed": 5,
-    "failed": 0,
-    "skipped": 0,
-    "flaky": 0,
-    "durationMs": 12886
-   }
-  },
-  "coverage": {
-   "lines": 41.41,
-   "statements": 39.79,
-   "functions": 30.27,
-   "branches": 31.85
-  },
-  "bundle": {
-   "criticalKb": 402.7,
-   "budgetKb": 420
-  },
-  "lighthouse": {
-   "performance": 66,
-   "accessibility": 98,
-   "bestPractices": 100,
-   "fcpMs": 3912,
-   "lcpMs": 7665,
-   "tbtMs": 82,
-   "cls": 0,
-   "speedIndexMs": 3912
-  },
-  "details": {
-   "vitest": "runs/20260611T133422Z-715848e-27350489727/vitest.json",
-   "playwright": "runs/20260611T133422Z-715848e-27350489727/playwright.json",
-   "lighthouse": "runs/20260611T133422Z-715848e-27350489727/lighthouse.json",
-   "size": "runs/20260611T133422Z-715848e-27350489727/size.json",
-   "coverage": "runs/20260611T133422Z-715848e-27350489727/coverage.json"
-  }
- },
- {
-  "id": "20260611T133145Z-c7653bb-27350300070",
-  "runId": "27350300070",
-  "runNumber": 56,
-  "runUrl": "https://github.com/prakashbsamanta/tuples/actions/runs/27350300070",
-  "context": "pr",
-  "pr": {
-   "number": 35,
-   "title": "fix: deploy reports dashboard + untrack stray artifact",
-   "url": "https://github.com/prakashbsamanta/tuples/pull/35"
-  },
-  "branch": "chore/untrack-test-artifacts",
-  "sha": "c7653bb19e105756578a0687cc8bc7d1f67fef42",
-  "shortSha": "c7653bb",
-  "commitUrl": "https://github.com/prakashbsamanta/tuples/commit/c7653bb19e105756578a0687cc8bc7d1f67fef42",
-  "timestamp": "2026-06-11T13:31:45.444Z",
-  "status": "passed",
-  "suites": {
-   "unit": {
-    "total": 67,
-    "passed": 67,
-    "failed": 0,
-    "skipped": 0,
-    "durationMs": 71.298828125,
-    "files": 10
-   },
-   "integration": {
-    "total": 22,
-    "passed": 22,
-    "failed": 0,
-    "skipped": 0,
-    "durationMs": 11069.756103515625,
-    "files": 2
-   },
-   "e2e": {
-    "total": 5,
-    "passed": 5,
-    "failed": 0,
-    "skipped": 0,
-    "flaky": 0,
-    "durationMs": 13230
-   }
-  },
-  "coverage": {
-   "lines": 41.41,
-   "statements": 39.79,
-   "functions": 30.27,
-   "branches": 31.85
-  },
-  "bundle": {
-   "criticalKb": 402.7,
-   "budgetKb": 420
-  },
-  "lighthouse": {
-   "performance": 66,
-   "accessibility": 98,
-   "bestPractices": 100,
-   "fcpMs": 3916,
-   "lcpMs": 7670,
-   "tbtMs": 80,
-   "cls": 0,
-   "speedIndexMs": 3916
-  },
-  "details": {
-   "vitest": "runs/20260611T133145Z-c7653bb-27350300070/vitest.json",
-   "playwright": "runs/20260611T133145Z-c7653bb-27350300070/playwright.json",
-   "lighthouse": "runs/20260611T133145Z-c7653bb-27350300070/lighthouse.json",
-   "size": "runs/20260611T133145Z-c7653bb-27350300070/size.json",
-   "coverage": "runs/20260611T133145Z-c7653bb-27350300070/coverage.json"
-  }
- },
- {
-  "id": "20260611T132939Z-1f6be5f-27350208794",
-  "runId": "27350208794",
-  "runNumber": 55,
-  "runUrl": "https://github.com/prakashbsamanta/tuples/actions/runs/27350208794",
-  "context": "pr",
-  "pr": {
-   "number": 35,
-   "title": "chore: untrack stray Playwright artifact",
-   "url": "https://github.com/prakashbsamanta/tuples/pull/35"
-  },
-  "branch": "chore/untrack-test-artifacts",
-  "sha": "1f6be5f533daa626a4098fe339052c9f8e685f6b",
-  "shortSha": "1f6be5f",
-  "commitUrl": "https://github.com/prakashbsamanta/tuples/commit/1f6be5f533daa626a4098fe339052c9f8e685f6b",
-  "timestamp": "2026-06-11T13:29:39.193Z",
-  "status": "passed",
-  "suites": {
-   "unit": {
-    "total": 67,
-    "passed": 67,
-    "failed": 0,
-    "skipped": 0,
-    "durationMs": 65.3779296875,
-    "files": 10
-   },
-   "integration": {
-    "total": 22,
-    "passed": 22,
-    "failed": 0,
-    "skipped": 0,
-    "durationMs": 11069.74853515625,
-    "files": 2
-   },
-   "e2e": {
-    "total": 5,
-    "passed": 5,
-    "failed": 0,
-    "skipped": 0,
-    "flaky": 0,
-    "durationMs": 12460
-   }
-  },
-  "coverage": {
-   "lines": 41.41,
-   "statements": 39.79,
-   "functions": 30.27,
-   "branches": 31.85
-  },
-  "bundle": {
-   "criticalKb": 402.7,
-   "budgetKb": 420
-  },
-  "lighthouse": {
-   "performance": 66,
-   "accessibility": 98,
-   "bestPractices": 100,
-   "fcpMs": 3914,
-   "lcpMs": 7667,
-   "tbtMs": 80,
-   "cls": 0,
-   "speedIndexMs": 3914
-  },
-  "details": {
-   "vitest": "runs/20260611T132939Z-1f6be5f-27350208794/vitest.json",
-   "playwright": "runs/20260611T132939Z-1f6be5f-27350208794/playwright.json",
-   "lighthouse": "runs/20260611T132939Z-1f6be5f-27350208794/lighthouse.json",
-   "size": "runs/20260611T132939Z-1f6be5f-27350208794/size.json",
-   "coverage": "runs/20260611T132939Z-1f6be5f-27350208794/coverage.json"
-  }
- },
- {
-  "id": "20260611T132834Z-0d6c8d7-27350148320",
-  "runId": "27350148320",
-  "runNumber": 54,
-  "runUrl": "https://github.com/prakashbsamanta/tuples/actions/runs/27350148320",
-  "context": "production",
-  "pr": null,
-  "branch": "main",
-  "sha": "0d6c8d78cbdf56883ae1a7e35b48e1276e081ce3",
-  "shortSha": "0d6c8d7",
-  "commitUrl": "https://github.com/prakashbsamanta/tuples/commit/0d6c8d78cbdf56883ae1a7e35b48e1276e081ce3",
-  "timestamp": "2026-06-11T13:28:34.455Z",
-  "status": "passed",
-  "suites": {
-   "unit": {
-    "total": 67,
-    "passed": 67,
-    "failed": 0,
-    "skipped": 0,
-    "durationMs": 69.938232421875,
-    "files": 10
-   },
-   "integration": {
-    "total": 22,
-    "passed": 22,
-    "failed": 0,
-    "skipped": 0,
-    "durationMs": 11220.13232421875,
-    "files": 2
-   },
-   "e2e": {
-    "total": 5,
-    "passed": 5,
-    "failed": 0,
-    "skipped": 0,
-    "flaky": 0,
-    "durationMs": 12968
-   }
-  },
-  "coverage": {
-   "lines": 41.41,
-   "statements": 39.79,
-   "functions": 30.27,
-   "branches": 31.85
-  },
-  "bundle": {
-   "criticalKb": 402.7,
-   "budgetKb": 420
-  },
-  "lighthouse": {
-   "performance": 67,
-   "accessibility": 98,
-   "bestPractices": 100,
-   "fcpMs": 3811,
-   "lcpMs": 7414,
-   "tbtMs": 40,
-   "cls": 0,
-   "speedIndexMs": 3811
-  },
-  "details": {
-   "vitest": "runs/20260611T132834Z-0d6c8d7-27350148320/vitest.json",
-   "playwright": "runs/20260611T132834Z-0d6c8d7-27350148320/playwright.json",
-   "lighthouse": "runs/20260611T132834Z-0d6c8d7-27350148320/lighthouse.json",
-   "size": "runs/20260611T132834Z-0d6c8d7-27350148320/size.json",
-   "coverage": "runs/20260611T132834Z-0d6c8d7-27350148320/coverage.json"
-  }
- },
- {
-  "id": "20260611T132604Z-a4f869b-27349995047",
-  "runId": "27349995047",
-  "runNumber": 53,
-  "runUrl": "https://github.com/prakashbsamanta/tuples/actions/runs/27349995047",
-  "context": "pr",
-  "pr": {
-   "number": 34,
-   "title": "feat: kinetic redesign, expert curriculum v2, and Deep Field worlds",
-   "url": "https://github.com/prakashbsamanta/tuples/pull/34"
-  },
-  "branch": "feat/kinetic-redesign",
-  "sha": "a4f869bfcb0c93eec510ed712280b32111b5091b",
-  "shortSha": "a4f869b",
-  "commitUrl": "https://github.com/prakashbsamanta/tuples/commit/a4f869bfcb0c93eec510ed712280b32111b5091b",
-  "timestamp": "2026-06-11T13:26:04.606Z",
-  "status": "passed",
-  "suites": {
-   "unit": {
-    "total": 67,
-    "passed": 67,
-    "failed": 0,
-    "skipped": 0,
-    "durationMs": 90.27783203125,
-    "files": 10
-   },
-   "integration": {
-    "total": 22,
-    "passed": 22,
-    "failed": 0,
-    "skipped": 0,
-    "durationMs": 11373.582275390625,
-    "files": 2
-   },
-   "e2e": {
-    "total": 5,
-    "passed": 5,
-    "failed": 0,
-    "skipped": 0,
-    "flaky": 0,
-    "durationMs": 12670
-   }
-  },
-  "coverage": {
-   "lines": 41.41,
-   "statements": 39.79,
-   "functions": 30.27,
-   "branches": 31.85
-  },
-  "bundle": {
-   "criticalKb": 402.7,
-   "budgetKb": 420
-  },
-  "lighthouse": {
-   "performance": 67,
-   "accessibility": 98,
-   "bestPractices": 100,
-   "fcpMs": 3818,
-   "lcpMs": 7421,
-   "tbtMs": 40,
-   "cls": 0,
-   "speedIndexMs": 3818
-  },
-  "details": {
-   "vitest": "runs/20260611T132604Z-a4f869b-27349995047/vitest.json",
-   "playwright": "runs/20260611T132604Z-a4f869b-27349995047/playwright.json",
-   "lighthouse": "runs/20260611T132604Z-a4f869b-27349995047/lighthouse.json",
-   "size": "runs/20260611T132604Z-a4f869b-27349995047/size.json",
-   "coverage": "runs/20260611T132604Z-a4f869b-27349995047/coverage.json"
-  }
- },
- {
-  "id": "20260611T132251Z-fd5918a-27349804056",
-  "runId": "27349804056",
-  "runNumber": 52,
-  "runUrl": "https://github.com/prakashbsamanta/tuples/actions/runs/27349804056",
-  "context": "pr",
-  "pr": {
-   "number": 34,
-   "title": "feat: kinetic redesign, expert curriculum v2, and Deep Field worlds",
-   "url": "https://github.com/prakashbsamanta/tuples/pull/34"
-  },
-  "branch": "feat/kinetic-redesign",
-  "sha": "fd5918a9eed7b62f8aa38bf8cf7c1f839550f86b",
-  "shortSha": "fd5918a",
-  "commitUrl": "https://github.com/prakashbsamanta/tuples/commit/fd5918a9eed7b62f8aa38bf8cf7c1f839550f86b",
-  "timestamp": "2026-06-11T13:22:51.314Z",
-  "status": "passed",
-  "suites": {
-   "unit": {
-    "total": 67,
-    "passed": 67,
-    "failed": 0,
-    "skipped": 0,
-    "durationMs": 69.25341796875,
-    "files": 10
-   },
-   "integration": {
-    "total": 22,
-    "passed": 22,
-    "failed": 0,
-    "skipped": 0,
-    "durationMs": 11988.964599609375,
-    "files": 2
-   },
-   "e2e": {
-    "total": 5,
-    "passed": 5,
-    "failed": 0,
-    "skipped": 0,
-    "flaky": 0,
-    "durationMs": 12919
-   }
-  },
-  "coverage": {
-   "lines": 41.41,
-   "statements": 39.79,
-   "functions": 30.27,
-   "branches": 31.85
-  },
-  "bundle": {
-   "criticalKb": 402.7,
-   "budgetKb": 420
-  },
-  "lighthouse": {
-   "performance": 66,
-   "accessibility": 98,
-   "bestPractices": 100,
-   "fcpMs": 3913,
-   "lcpMs": 7666,
-   "tbtMs": 80,
-   "cls": 0,
-   "speedIndexMs": 3913
-  },
-  "details": {
-   "vitest": "runs/20260611T132251Z-fd5918a-27349804056/vitest.json",
-   "playwright": "runs/20260611T132251Z-fd5918a-27349804056/playwright.json",
-   "lighthouse": "runs/20260611T132251Z-fd5918a-27349804056/lighthouse.json",
-   "size": "runs/20260611T132251Z-fd5918a-27349804056/size.json",
-   "coverage": "runs/20260611T132251Z-fd5918a-27349804056/coverage.json"
   }
  }
 ]
