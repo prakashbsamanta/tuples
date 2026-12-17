@@ -1,5 +1,76 @@
 [
  {
+  "id": "20261217T144918Z-2ab8428-50079931984",
+  "runId": "50079931984",
+  "runNumber": 218,
+  "runUrl": "https://github.com/prakashbsamanta/tuples/actions/runs/50079931984",
+  "context": "pr",
+  "pr": {
+   "number": 135,
+   "title": "build(deps-dev): bump vite from 7.3.7 to 7.3.8",
+   "url": "https://github.com/prakashbsamanta/tuples/pull/135"
+  },
+  "branch": "dependabot/npm_and_yarn/vite-7.3.8",
+  "sha": "2ab8428c71525025cb65de6a5947792dec83f37a",
+  "shortSha": "2ab8428",
+  "commitUrl": "https://github.com/prakashbsamanta/tuples/commit/2ab8428c71525025cb65de6a5947792dec83f37a",
+  "timestamp": "2026-12-17T14:49:18.340Z",
+  "status": "passed",
+  "suites": {
+   "unit": {
+    "total": 67,
+    "passed": 67,
+    "failed": 0,
+    "skipped": 0,
+    "durationMs": 54.9609375,
+    "files": 10
+   },
+   "integration": {
+    "total": 22,
+    "passed": 22,
+    "failed": 0,
+    "skipped": 0,
+    "durationMs": 6155.909423828125,
+    "files": 2
+   },
+   "e2e": {
+    "total": 5,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "flaky": 0,
+    "durationMs": 14928
+   }
+  },
+  "coverage": {
+   "lines": 41.41,
+   "statements": 39.79,
+   "functions": 30.27,
+   "branches": 31.85
+  },
+  "bundle": {
+   "criticalKb": 413.3,
+   "budgetKb": 420
+  },
+  "lighthouse": {
+   "performance": 66,
+   "accessibility": 98,
+   "bestPractices": 100,
+   "fcpMs": 3912,
+   "lcpMs": 7664,
+   "tbtMs": 18,
+   "cls": 0,
+   "speedIndexMs": 3912
+  },
+  "details": {
+   "vitest": "runs/20261217T144918Z-2ab8428-50079931984/vitest.json",
+   "playwright": "runs/20261217T144918Z-2ab8428-50079931984/playwright.json",
+   "lighthouse": "runs/20261217T144918Z-2ab8428-50079931984/lighthouse.json",
+   "size": "runs/20261217T144918Z-2ab8428-50079931984/size.json",
+   "coverage": "runs/20261217T144918Z-2ab8428-50079931984/coverage.json"
+  }
+ },
+ {
   "id": "20261214T043442Z-bfc21ce-49213081335",
   "runId": "49213081335",
   "runNumber": 217,
@@ -10432,216 +10503,6 @@
    "lighthouse": "runs/20260622T042958Z-2681e85-27929615506/lighthouse.json",
    "size": "runs/20260622T042958Z-2681e85-27929615506/size.json",
    "coverage": "runs/20260622T042958Z-2681e85-27929615506/coverage.json"
-  }
- },
- {
-  "id": "20260615T043641Z-064260b-27524237154",
-  "runId": "27524237154",
-  "runNumber": 61,
-  "runUrl": "https://github.com/prakashbsamanta/tuples/actions/runs/27524237154",
-  "context": "pr",
-  "pr": {
-   "number": 39,
-   "title": "build(deps): bump react-resizable-panels from 3.0.6 to 4.11.2",
-   "url": "https://github.com/prakashbsamanta/tuples/pull/39"
-  },
-  "branch": "dependabot/npm_and_yarn/react-resizable-panels-4.11.2",
-  "sha": "064260bf981c1a876865c2bcc9d5af439b99daf3",
-  "shortSha": "064260b",
-  "commitUrl": "https://github.com/prakashbsamanta/tuples/commit/064260bf981c1a876865c2bcc9d5af439b99daf3",
-  "timestamp": "2026-06-15T04:36:41.916Z",
-  "status": "passed",
-  "suites": {
-   "unit": {
-    "total": 67,
-    "passed": 67,
-    "failed": 0,
-    "skipped": 0,
-    "durationMs": 82.361572265625,
-    "files": 10
-   },
-   "integration": {
-    "total": 22,
-    "passed": 22,
-    "failed": 0,
-    "skipped": 0,
-    "durationMs": 10762.1162109375,
-    "files": 2
-   },
-   "e2e": {
-    "total": 0,
-    "passed": 0,
-    "failed": 0,
-    "skipped": 0,
-    "flaky": 0,
-    "durationMs": 60882
-   }
-  },
-  "coverage": {
-   "lines": 41.41,
-   "statements": 39.79,
-   "functions": 30.27,
-   "branches": 31.85
-  },
-  "bundle": null,
-  "lighthouse": {
-   "performance": 0,
-   "accessibility": 0,
-   "bestPractices": 0,
-   "fcpMs": 0,
-   "lcpMs": 0,
-   "tbtMs": 0,
-   "cls": 0,
-   "speedIndexMs": 0
-  },
-  "details": {
-   "vitest": "runs/20260615T043641Z-064260b-27524237154/vitest.json",
-   "playwright": "runs/20260615T043641Z-064260b-27524237154/playwright.json",
-   "lighthouse": "runs/20260615T043641Z-064260b-27524237154/lighthouse.json",
-   "size": null,
-   "coverage": "runs/20260615T043641Z-064260b-27524237154/coverage.json"
-  }
- },
- {
-  "id": "20260615T043536Z-cd7f833-27524230543",
-  "runId": "27524230543",
-  "runNumber": 60,
-  "runUrl": "https://github.com/prakashbsamanta/tuples/actions/runs/27524230543",
-  "context": "pr",
-  "pr": {
-   "number": 38,
-   "title": "build(deps): bump the dev-minor-patch group with 4 updates",
-   "url": "https://github.com/prakashbsamanta/tuples/pull/38"
-  },
-  "branch": "dependabot/npm_and_yarn/dev-minor-patch-f7a97f9bd1",
-  "sha": "cd7f833306da9e4a7842004910dc990ec6f0618b",
-  "shortSha": "cd7f833",
-  "commitUrl": "https://github.com/prakashbsamanta/tuples/commit/cd7f833306da9e4a7842004910dc990ec6f0618b",
-  "timestamp": "2026-06-15T04:35:36.303Z",
-  "status": "passed",
-  "suites": {
-   "unit": {
-    "total": 67,
-    "passed": 67,
-    "failed": 0,
-    "skipped": 0,
-    "durationMs": 72.414306640625,
-    "files": 10
-   },
-   "integration": {
-    "total": 22,
-    "passed": 22,
-    "failed": 0,
-    "skipped": 0,
-    "durationMs": 11223.151123046875,
-    "files": 2
-   },
-   "e2e": {
-    "total": 5,
-    "passed": 5,
-    "failed": 0,
-    "skipped": 0,
-    "flaky": 0,
-    "durationMs": 12697
-   }
-  },
-  "coverage": {
-   "lines": 41.41,
-   "statements": 39.79,
-   "functions": 30.27,
-   "branches": 31.85
-  },
-  "bundle": {
-   "criticalKb": 402.9,
-   "budgetKb": 420
-  },
-  "lighthouse": {
-   "performance": 66,
-   "accessibility": 98,
-   "bestPractices": 100,
-   "fcpMs": 3914,
-   "lcpMs": 7667,
-   "tbtMs": 109,
-   "cls": 0,
-   "speedIndexMs": 3914
-  },
-  "details": {
-   "vitest": "runs/20260615T043536Z-cd7f833-27524230543/vitest.json",
-   "playwright": "runs/20260615T043536Z-cd7f833-27524230543/playwright.json",
-   "lighthouse": "runs/20260615T043536Z-cd7f833-27524230543/lighthouse.json",
-   "size": "runs/20260615T043536Z-cd7f833-27524230543/size.json",
-   "coverage": "runs/20260615T043536Z-cd7f833-27524230543/coverage.json"
-  }
- },
- {
-  "id": "20260615T043500Z-f20845d-27524206581",
-  "runId": "27524206581",
-  "runNumber": 59,
-  "runUrl": "https://github.com/prakashbsamanta/tuples/actions/runs/27524206581",
-  "context": "pr",
-  "pr": {
-   "number": 37,
-   "title": "ci: bump actions/download-artifact from 7.0.0 to 8.0.1",
-   "url": "https://github.com/prakashbsamanta/tuples/pull/37"
-  },
-  "branch": "dependabot/github_actions/actions/download-artifact-8.0.1",
-  "sha": "f20845d0b520a18ac918a99af4c044fbc7c06470",
-  "shortSha": "f20845d",
-  "commitUrl": "https://github.com/prakashbsamanta/tuples/commit/f20845d0b520a18ac918a99af4c044fbc7c06470",
-  "timestamp": "2026-06-15T04:35:00.066Z",
-  "status": "passed",
-  "suites": {
-   "unit": {
-    "total": 67,
-    "passed": 67,
-    "failed": 0,
-    "skipped": 0,
-    "durationMs": 75.601806640625,
-    "files": 10
-   },
-   "integration": {
-    "total": 22,
-    "passed": 22,
-    "failed": 0,
-    "skipped": 0,
-    "durationMs": 10805.197509765625,
-    "files": 2
-   },
-   "e2e": {
-    "total": 5,
-    "passed": 5,
-    "failed": 0,
-    "skipped": 0,
-    "flaky": 0,
-    "durationMs": 14591
-   }
-  },
-  "coverage": {
-   "lines": 41.41,
-   "statements": 39.79,
-   "functions": 30.27,
-   "branches": 31.85
-  },
-  "bundle": {
-   "criticalKb": 402.7,
-   "budgetKb": 420
-  },
-  "lighthouse": {
-   "performance": 67,
-   "accessibility": 98,
-   "bestPractices": 100,
-   "fcpMs": 3920,
-   "lcpMs": 7524,
-   "tbtMs": 40,
-   "cls": 0,
-   "speedIndexMs": 3920
-  },
-  "details": {
-   "vitest": "runs/20260615T043500Z-f20845d-27524206581/vitest.json",
-   "playwright": "runs/20260615T043500Z-f20845d-27524206581/playwright.json",
-   "lighthouse": "runs/20260615T043500Z-f20845d-27524206581/lighthouse.json",
-   "size": "runs/20260615T043500Z-f20845d-27524206581/size.json",
-   "coverage": "runs/20260615T043500Z-f20845d-27524206581/coverage.json"
   }
  }
 ]
